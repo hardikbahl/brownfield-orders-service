@@ -1,0 +1,14 @@
+{
+  "name": "brownfield-orders-service",
+  "version": "1.4.2",
+  "description": "Legacy order processing service with an outdated CI workflow",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/*.test.js",
+    "lint": "node scripts/check-style.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
